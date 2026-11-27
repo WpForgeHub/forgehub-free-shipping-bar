@@ -27,6 +27,14 @@ Customizable WooCommerce free shipping progress bar for cart, mini-cart, and pro
 | Unlocked Celebration Confetti Animation | — | ✅ |
 | Reward Coupon Code Display, Copy Button & Auto-Apply | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Free Shipping Bar WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-free-shipping-bar` to `/wp-content/plugins/`.
